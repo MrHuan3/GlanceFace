@@ -3,8 +3,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 from torch.utils.data import DataLoader
 from dataset import MBTI_Dataset, MBTI_LMDB_Dataset
-# from net import build_model
-from baseline_net import build_model
+from net import build_model
 import random
 import numpy as np
 from tqdm import tqdm
@@ -78,7 +77,7 @@ with torch.no_grad():
         bgr = bgr.to(device, non_blocking=True)
         embedding = embedding.to(device, non_blocking=True)
         
-        dim4logits, embed, norm = model(bgr)
+        dim4logits, embed, norm = model(bgr, embedding)
         dim4probs = F.softmax(dim4logits, dim=-1)
 
         mbti16_probs = []
