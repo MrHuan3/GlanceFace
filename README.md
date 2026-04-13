@@ -15,7 +15,7 @@ This is a PyTorch implementation of **GlanceFace** proposed by our paper [Knowin
 
 ### Dataset
 
-Please download the  dataset from [HuggingFace](https://huggingface.co/datasets/MrHuan3/GlanceFace-MBTI) or [Baidu Drive](https://pan.baidu.com/s/1OxfUGFJwC-1cBQMnzc75ow?pwd=8qsd) (password: 8qsd).
+Please download the  dataset from [Baidu Drive](https://pan.baidu.com/s/1OxfUGFJwC-1cBQMnzc75ow?pwd=8qsd) (password: 8qsd).
 
 ### Model
 
