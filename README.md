@@ -1,6 +1,6 @@
 # GlanceFace
 
-This is a PyTorch implementation of **GlanceFace** proposed by our paper [Knowing You at First Glance: Learning Apparent Personality from Faces](???)".
+This is a PyTorch implementation of **GlanceFace** proposed by our paper [Knowing You at First Glance: Learning Apparent Personality from Faces](https://arxiv.org/abs/2607.14631)" accepted by PRCV26.
 
 ---
 
@@ -48,5 +48,13 @@ bash eval_model.sh
 If you find our code useful, please generously cite our paper.
 
 ```
-yet to complete
+@misc{chen2026knowingglanceinferringapparent,
+      title={Knowing You at First Glance: Inferring Apparent Personality from Faces}, 
+      author={Shuhuan Chen and Xiangyu Zhu and Weisong Zhao and Haichao Shi and Xiao-Yu Zhang and Zhen Lei},
+      year={2026},
+      eprint={2607.14631},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2607.14631}, 
+}
 ```
